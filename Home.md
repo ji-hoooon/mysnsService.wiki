@@ -14,7 +14,7 @@
 ## git 관리 전략 (flow) 선정
 gitlabflow를 사용합니다.
 
-![image](https://user-images.githubusercontent.com/37648641/207783759-29fe3c78-0932-4343-9650-c036e2e0e801.png)
+![image](https://user-images.githubusercontent.com/37648641/207787952-4a8ed12f-63fc-499e-abcb-f7fe627ff857.png)
 
 ---
 ## commit convention
