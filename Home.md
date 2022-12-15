@@ -1,1 +1,41 @@
-Welcome to the mysnsService wiki!
+## Branch protection rules
+* main 브랜치에는 바로 머지가 불가능합니다!
+* 2명의 승인을 받으셔야 합니다!
+* 또한, 문제가 발생했을경우 resolve하셔야합니다!
+* 이 사항은 관리자도 해당합니다.
+---
+## Issue_template
+* 기능 템플릿
+* 버그 템플릿
+* 문서 템플릿
+
+#### 세 가지 템플릿이 존재합니다.
+---
+## git 관리 전략 (flow) 선정
+gitlabflow를 사용합니다.
+
+![image](https://user-images.githubusercontent.com/37648641/207783759-29fe3c78-0932-4343-9650-c036e2e0e801.png)
+
+---
+## commit convention
+
+```python
+Feat: "로그인 함수 추가"
+
+로그인 요청을 위한 함수 구현
+
+Closes: #123
+```
+
+---
+## issue/pr template issue label 
+
+*feat 라벨은 생성
+#### 나머지 라벨은 그대로 사용한다.
+
+---
+## 마일스톤
+* 2022-12-15~2022-12-15
+* 나만의 sns 서비스 만들기
+* 조원 : 5명
+* 조장 : 이지훈
